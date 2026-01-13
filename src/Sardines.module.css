@@ -1,0 +1,11 @@
+.gifContainer {
+  z-index: -1;
+}
+.sardinesGif {
+  height: auto;
+  width: 90vw;
+}
+
+#sardineTextContainer {
+  margin-top: 70vh;
+}

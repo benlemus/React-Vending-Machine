@@ -1,0 +1,8 @@
+.chipBag {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 700px;
+  height: auto;
+  pointer-events: none;
+  z-index: -1;
+}

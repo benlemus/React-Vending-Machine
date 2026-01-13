@@ -1,23 +1,31 @@
 import { Link } from "react-router-dom";
+import machineImg from "./assets/vending-machine.png";
+import styles from "./VendingMachine.module.css";
 
 export default function VendingMachine() {
   return (
-    <div className="vending-machine">
-      <h1>Vending Machine</h1>
-
-      <div className="welcome">
-        <p>HELLO, I AM A VENDING MACHINE. WHAT WOULD YOU LIKE TO EAT?</p>
-      </div>
-
-      <div className="items">
-        <div className="item">
-          <Link to="/soda">Soda</Link>
+    <div
+      className={styles.vendingMachine}
+      style={{ backgroundImage: `url(${machineImg})` }}
+    >
+      <div className={styles.content}>
+        <div className={styles.welcome}>
+          <p>
+            HELLO, I AM A VENDING MACHINE. <br />
+            WHAT WOULD YOU LIKE TO HAVE?
+          </p>
         </div>
-        <div className="item">
-          <Link to="/chips">Chips</Link>
-        </div>
-        <div className="item">
-          <Link to="/fresh-sardines">Fresh Sardines</Link>
+
+        <div className={styles.items}>
+          <div className={styles.item} id="soda">
+            <Link to="/soda">Soda</Link>
+          </div>
+          <div className={styles.item} id="chips">
+            <Link to="/chips">Chips</Link>
+          </div>
+          <div className={styles.item}>
+            <Link to="/fresh-sardines">Fresh Sardines</Link>
+          </div>
         </div>
       </div>
     </div>
