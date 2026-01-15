@@ -12,17 +12,22 @@ This application is to practice React-Router-Dom.
 
 Home - pick from the items
 
+![Home Page](screenshots/home.png)
+
 ### `/soda`
 
 Soda - hopefully this quenches your thirst
+![Soda Page](screenshots/soda.png)
 
 ### `/chips`
 
 Chips - enjoy some crunchy chips
+![Chips Page](screenshots/chips.png)
 
 ### `/fresh-sardines`
 
 Fresh Sardines - I don't blame you if you skip these...
+![Fresh Sardines Page](screenshots/sardines.png)
 
 ## Available Scripts
 
